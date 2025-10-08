@@ -31,18 +31,17 @@ Project ini menggunakan:
     - wordcloud
 
 ## 📂 Project Structure
-Disney_Plus_Analysis/
-│── data/
-│   └── disney_plus_titles.csv    # Dataset utama
-│
-├── main.ipynb                    # Notebook analisis utama
-├── README.md                     # Dokumentasi proyek
-└── .gitignore                    # File gitignore untuk exclude .venv, output, dll
+Disney_Plus_Analysis
+- data
+    - Disney_plus_titles.csv    # Dataset utama
+- main.ipynb                    # Notebook analisis utama
+- README.md                     # Dokumentasi proyek
+- .gitignore                    # File gitignore untuk exclude .venv, output, dll
+- output                        # Output Diagram 
 
 ## 📊 Dataset
 
 - Sumber: Dataset berasal dari Disney+ Titles on Kaggle
-- Jumlah entri: ~1450 baris
 - Fitur utama:
     - show_id : ID unik untuk setiap tayangan
     - type : Jenis tayangan (Movie / TV Show)
@@ -75,29 +74,55 @@ Analisis dilakukan melalui beberapa tahap:
 3. Insight
     - Sebagian besar konten Disney+ didominasi oleh Movie.
     - Rating terbanyak berada di TV-G dan TV-PG → menegaskan target utama Disney adalah keluarga dan anak-anak. Dominasi konten dengan rating ramah anak ini selaras dengan positioning Disney+ sebagai platform hiburan keluarga. Hal ini sekaligus menjadi diferensiasi utama Disney+ dibandingkan kompetitornya (misalnya Netflix atau HBO Max) yang memiliki lebih banyak konten dewasa.
-    - Produksi terbesar berasal dari United States, diikuti oleh Kanada dan UK.
+    - Produksi terbesar berasal dari United States dan UK, diikuti, Australia, serta beberapa negara Eropa lainnya.
     - Beberapa aktor dan sutradara sering muncul berulang kali dalam katalog Disney+.
 
 ## 📷 Contoh Visualisasi
 Beberapa output visualisasi dari analisis ini:
+
 ![alt text](image.png)
+Gambar 1: Distribusi konten Movie vs TV Show di Disney+ menunjukkan dominasi film dibanding serial.
+
 ![alt text](image-1.png)
+Gambar 2. Rating TV-G dan TV-PG paling banyak ditemukan, menandakan target utama Disney+ adalah keluarga dan anak-anak.
+
 ![alt text](image-2.png)
+Gambar 3. Distribusi rating berdasarkan jenis tayangan menunjukkan bahwa sebagian besar Movie di Disney+ berada pada kategori ramah keluarga (G, PG, TV-G), mencerminkan fokus platform terhadap konten anak dan keluarga. Sementara itu, TV Show menampilkan variasi rating lebih luas, terutama pada kategori TV-Y7 dan TV-14, yang menandakan perluasan target audiens ke remaja.
+
 
 ## 📊 Distribusi Rating berdasarkan Type
+Beberapa output visualisasi dengan Pie-Chart
 ![alt text](image-3.png)
+Gambar 4. Mayoritas konten di Disney+ merupakan Movie (sekitar 73%), sedangkan TV Show hanya mencakup 27% dari total katalog. Hal ini menegaskan fokus utama Disney+ pada film keluarga dan animasi sebagai identitas platformnya.
+
 ![alt text](image-4.png)
+Gambar 5. Mayoritas konten di Disney+ memiliki rating TV-G (21,9%), TV-PG (20,8%), dan G (17,4%), yang menunjukkan bahwa platform ini berfokus pada konten ramah keluarga. Sementara rating remaja dan dewasa seperti PG-13 dan TV-14 hanya mencakup sebagian kecil dari katalog.
 
 ## 🌍 WordCloud Negara Produksi
 ![alt text](image-5.png)
+Gambar 6. WordCloud negara produksi menunjukkan dominasi konten yang berasal dari United States dan United Kingdom, diikuti oleh Canada, Australia, serta beberapa negara Eropa lainnya.
 
 ## WordCloud Cast in the show
 ![alt text](image-6.png)
+Gambar 7. WordCloud pemeran menampilkan nama-nama aktor yang paling sering muncul di katalog Disney+, seperti James, John, Robert, dan Michael, menandakan adanya aktor yang berperan di banyak judul.
 
 ## WordCloud Director
 ![alt text](image-7.png)
+Gambar 8. WordCloud sutradara memperlihatkan bahwa beberapa nama seperti David, John, Robert, dan Mark paling dominan, mencerminkan kontribusi besar mereka dalam berbagai produksi Disney+.
 
 ## WordCloud Category of the show 
 ![alt text](image-8.png)
+Gambar 9. WordCloud kategori menunjukkan bahwa genre seperti Family, Comedy, Adventure, dan Animation mendominasi, menegaskan karakteristik utama Disney+ sebagai platform hiburan keluarga.
+
+## 🔍 Key Findings
+- 72,6% konten Disney+ merupakan film, bukan TV show.
+- 86,8% konten memiliki rating ramah anak (TV-G & TV-PG).
+- Top 3 negara produksi: US, UK, Canada.
+- Dominasi genre: Animation, Adventure, Family, Comedy.
+
+## 🚀 Next Steps
+- Menganalisis tren penambahan konten dari tahun ke tahun.
+- Membandingkan katalog Disney+ dengan platform lain (Netflix, Amazon Prime).
+- Membuat dashboard interaktif menggunakan Streamlit atau Power BI.
 
 Notebook selesai~

@@ -7,6 +7,12 @@ __pycache__/
 *.pyo
 *.pyd
 
+# Gambar Sementara
+ cast.png
+category.png
+country.png
+country_globe.png
+director.png
 
 # System files (kadang nongol di Windows/Mac)
 .DS_Store
