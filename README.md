@@ -1,4 +1,4 @@
-#                                  Disney Plus Analysis 🎬📊
+##                                  Disney Plus Analysis 🎬📊
 
 **Latar Belakang**
 Proyek ini dibuat sebagai bagian dari eksplorasi analisis data platform streaming untuk memahami bagaimana perusahaan OTT seperti Disney+ mengelola katalog konten mereka. 
@@ -13,16 +13,15 @@ Tujuan dari proyek ini adalah:
 ## 📌 Project Overview
 - Data cleaning & preprocessing
 - Exploratory Data Analysis (EDA)
-- Visualization of trends in:
-  - Country distribution
-  - Content category (Movie/TV Show)
-  - Rating
-  - Director & Cast
+- Visualization of trends :
+  - Distribution of Disney Content Type (Movie/TV Show)
+  - Distribution of Disney Ratings
+  - Relation between Type and Rating
 - WordCloud for text-based insights
 
 ## 🛠️ Tools & Libraries
 Project ini menggunakan:
-- Python 3.12
+- Python 3.12.10
 - Library utama:
     - numpy
     - pandas
@@ -37,11 +36,11 @@ Disney_Plus_Analysis
 - main.ipynb                    # Notebook analisis utama
 - README.md                     # Dokumentasi proyek
 - .gitignore                    # File gitignore untuk exclude .venv, output, dll
-- output                        # Output Diagram 
+- output                        # Visualisai 
 
 ## 📊 Dataset
 
-- Sumber: Dataset berasal dari Disney+ Titles on Kaggle
+- Sumber: [Disney+ Titles on Kaggle] (https://www.kaggle.com/datasets/shivamb/disney-movies-and-tv-shows)
 - Fitur utama:
     - show_id : ID unik untuk setiap tayangan
     - type : Jenis tayangan (Movie / TV Show)
@@ -51,13 +50,10 @@ Disney_Plus_Analysis
     - country : Negara produksi
     - date_added : Tanggal tayangan ditambahkan ke Disney+
     - release_year : Tahun rilis
-    - rating : Rating tayangan (TV-G, PG, TV-14, dll.)
+    - rating : Rating tayangan (G, PG, PG-13, TV-14, TV-G, TV-PG, TV-Y, TV-Y7, TV-Y7-FV, nan.)
     - duration : Lama durasi film atau jumlah season (untuk TV Show)
     - listed_in : Genre/kategori konten
     - description : Deskripsi singkat konten
-    - year_added : tahun konten masuk ke Disney+
-    - month_added : bulan konten masuk ke Disney+
-    - day_added : tanggal (hari) konten ditambahka
 
 ## 📈 Analisis & Visualisasi
 
@@ -66,16 +62,20 @@ Analisis dilakukan melalui beberapa tahap:
     - Mengecek missing values
     - Memahami distribusi data
 2. Visualisasi Utama
-    - Distribusi Movie vs TV Show
-    - Jumlah tayangan berdasarkan rating
+    - Distribusi jenis konten (Movie vs TV Show)
+    - Distribusi rating konten
     - Negara dengan jumlah tayangan terbanyak
+    - Hubungan antara jenis konten dan rating
+    - Negara produksi teratas
+    - Distribusi tahun rilis
     - Sutradara & pemeran yang paling sering muncul
-    - WordCloud untuk category dan country
+    - Genre (Listed_in) paling populer
 3. Insight
     - Sebagian besar konten Disney+ didominasi oleh Movie.
     - Rating terbanyak berada di TV-G dan TV-PG → menegaskan target utama Disney adalah keluarga dan anak-anak. Dominasi konten dengan rating ramah anak ini selaras dengan positioning Disney+ sebagai platform hiburan keluarga. Hal ini sekaligus menjadi diferensiasi utama Disney+ dibandingkan kompetitornya (misalnya Netflix atau HBO Max) yang memiliki lebih banyak konten dewasa.
     - Produksi terbesar berasal dari United States dan UK, diikuti, Australia, serta beberapa negara Eropa lainnya.
     - Beberapa aktor dan sutradara sering muncul berulang kali dalam katalog Disney+.
+    - Genre yang paling dominan di Disney+ adalah Animation, Adventure, Family, dan Comedy, yang menggambarkan fokus platform terhadap konten ramah keluarga dan bernuansa petualangan, sesuai dengan citra Disney+ sebagai penyedia hiburan keluarga dan anak-anak.
 
 ## 📷 Contoh Visualisasi
 Beberapa output visualisasi dari analisis ini:
