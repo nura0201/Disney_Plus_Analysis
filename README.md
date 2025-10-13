@@ -36,7 +36,7 @@ Disney_Plus_Analysis
 - main.ipynb                    # Notebook analisis utama
 - README.md                     # Dokumentasi proyek
 - .gitignore                    # File gitignore untuk exclude .venv, output, dll
-- output                        # Visualisai 
+- output                        # Visualisasi 
 
 ## 📊 Dataset
 
